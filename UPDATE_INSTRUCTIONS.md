@@ -1,35 +1,30 @@
-# Portfolio update instructions
+# December 2026 portfolio update
 
-This folder is a ready-to-push copy of the portfolio repository.
+## What changed
 
-## Files changed
+- Added recent GitHub projects, StudyFlow and C++ coursework. Kept the existing visual identity.
+- Added technical experience and simulations separately from employment; HPE confirmation pending.
+- Updated skills, education, credentials and availability.
+- Kept six existing certificate images; no fabricated certificate images or demo links.
+- Updated general downloadable CV using the same verified information.
 
-- `index.html` — corrected and strengthened portfolio content
-- `styles.css` — layouts for experience and the new project previews
-- `assets/Joshua_Ojabo_Software_Engineering_Intern_CV.pdf` — downloadable CV
-- `assets/certificates/` — five certificate images used by the credential gallery
+## Push to GitHub
 
-`script.js` and `assets/gluca-showcase.png` remain in place and do not need manual editing.
+The supplied archive's Git remote is `https://github.com/joshojabs/portfolio-website.git`. Check that this repository is the one connected to the intended Vercel project (another portfolio repository exists).
 
-## Push from VS Code
-
-1. Open your existing `joshua-ojabo-portfolio` repository in VS Code.
-2. Replace its `index.html` and `styles.css` with the versions in this folder.
-3. Copy `assets/Joshua_Ojabo_Software_Engineering_Intern_CV.pdf` into the repository's `assets` folder.
-4. Copy the complete `assets/certificates` folder into the repository's `assets` folder.
-5. Run the site locally and check the links and wording.
-6. In the VS Code terminal, run:
+1. Extract this ZIP. In your existing local repository, copy the supplied files over their matching paths. Keep the existing `.git` folder.
+2. Review the website and the PDF, then run:
 
 ```bash
-git add index.html styles.css assets/Joshua_Ojabo_Software_Engineering_Intern_CV.pdf assets/certificates
-git commit -m "Add verified certificates to portfolio"
+git status
+git add index.html styles.css script.js README.md UPDATE_INSTRUCTIONS.md assets/Joshua_Ojabo_Software_Engineering_Intern_CV.pdf
+git diff --cached --stat
+git commit -m "Refresh portfolio for December 2026"
 git push origin main
 ```
 
-Vercel should redeploy automatically if the repository is connected to the current project.
+If Vercel is linked to this branch, it should redeploy after the push.
 
-## Before pushing
+## Review before publishing
 
-- Each Sovrano certificate links to its individual verification page.
-- The Educative card links to the uploaded certificate image and shows its credential ID.
-- The secure signup and IPv6 projects are labelled as coursework because no public repositories were available. Add code links only after those projects are published.
+Confirm approximate CGPA, simulation certificate details and contact links. The new project repository links were confirmed; live demo links for new projects were not available, so none were invented. Older demo links are retained from the original portfolio. Verify Vercel's connected repository and canonical URL before publishing.

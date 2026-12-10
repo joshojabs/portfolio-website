@@ -1,17 +1,13 @@
-# Joshua Ojabo — Portfolio
+# Joshua Ojabo — Software Engineering Portfolio
 
-Standalone portfolio website with no Base44 dependency.
-
-## Files
-- `index.html`
-- `styles.css`
-- `script.js`
+Static HTML, CSS and JavaScript portfolio, updated December 2026. No runtime dependencies.
 
 ## Run locally
-Open `index.html` directly, or use a static server.
+
+Open `index.html` or run `python -m http.server 8000` and visit http://localhost:8000.
 
 ## Deployment
-Compatible with Vercel, Netlify, GitHub Pages, Cloudflare Pages and standard static hosting.
 
-No framework, backend, external UI library, or Base44 runtime is required.
-# portfolio-website
+Compatible with Vercel, Netlify, GitHub Pages and other static hosting services.
+
+Project links point to the corresponding public GitHub repositories where available. Project preview illustrations are conceptual, not application screenshots. Some portfolio styling and development were AI-assisted.

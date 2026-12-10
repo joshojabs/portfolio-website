@@ -517,3 +517,41 @@ footer { background:var(--bg); border-top:1px solid var(--line); }
 .commerce-products i:nth-child(2) { background:linear-gradient(180deg,#fff 0 22%,#6c8870 22% 100%); }
 .commerce-products i:nth-child(3) { background:linear-gradient(180deg,#fff 0 22%,#b88962 22% 100%); }
 .commerce-action { width:42%; height:9px; margin:22px auto 0; border-radius:999px; background:#315c3a; }
+
+
+/* December 2026 portfolio additions */
+.project-card { display:flex; flex-direction:column; min-width:0; }
+.project-card .card-body { display:flex; flex-direction:column; flex:1; }
+.project-card .project-buttons { margin-top:auto; padding-top:18px; }
+.project-status { font-size:.76rem; font-weight:800; color:#4d5164; margin:0 0 8px; }
+.project-illustration { display:grid; place-items:center; padding:18px; background:linear-gradient(145deg,#111722,#243246); color:#f1f3f8; }
+.project-illustration svg { width:100%; max-width:290px; height:auto; }
+.preview-stack,.preview-flow,.preview-calendar,.preview-timer { width:100%; max-width:260px; }
+.preview-stack div { margin:10px 0; font-size:.75rem; }
+.preview-stack i { display:block; width:var(--bar); height:9px; border-radius:6px; background:#b69cff; margin-top:5px; }
+.preview-stack small,.preview-calendar small,.preview-flow small { color:#b2bdcb; font-size:.7rem; }
+.preview-flow { display:grid; gap:6px; text-align:center; font-size:.8rem; }
+.preview-flow span { border:1px solid #51627a; background:#263449; border-radius:8px; padding:10px; }
+.preview-flow b { color:#6ee7b7; }
+.preview-calendar > div { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin:15px 0; }
+.preview-calendar i { height:28px; border-radius:5px; background:#3b5271; }
+.preview-calendar i:nth-child(3n) { background:#8471d3; }
+.preview-calendar i:nth-child(4n) { background:#317e6a; }
+.preview-timer { text-align:center; }
+.preview-timer strong { display:block; font-size:3rem; letter-spacing:-.06em; }
+.preview-timer span { font-size:.7rem; letter-spacing:.15em; color:#6ee7b7; }
+.preview-timer i { display:block; height:5px; width:65%; background:#b69cff; border-radius:5px; margin:18px auto; }
+.project-archive { margin-top:24px; border:1px solid var(--line-dark); border-radius:24px; padding:24px; display:flex; gap:20px; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+.project-archive h3,.project-archive p { margin:0; }
+.project-archive p { margin-top:6px; color:#64646a; }
+.project-archive .project-buttons { margin-top:0; }
+.experience-group { font-size:1.15rem; margin:34px 0 12px; color:#c8bcff; }
+.experience-item a,.credential-text-link { color:#c8bcff; text-underline-offset:4px; }
+.credential-text-link { display:inline-block; margin-top:12px; font-weight:700; }
+.additional-achievements { margin-top:0; }
+@media (min-width:981px) and (max-width:1150px) { .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:680px) { .project-illustration { height:210px; } .project-archive { padding:18px; } }
+
+html:not(.motion-enabled) .reveal { opacity:1; transform:none; }
+html { scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
