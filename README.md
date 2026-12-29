@@ -1,10 +1,14 @@
 # Joshua Ojabo — Software Engineering Portfolio
 
-Static HTML, CSS and JavaScript portfolio, updated December 2026. No runtime dependencies.
+Static HTML, CSS and JavaScript portfolio, updated 29 December 2026. No runtime dependencies.
 
 ## Run locally
 
 Open `index.html` or run `python -m http.server 8000` and visit http://localhost:8000.
+
+## Current portfolio
+
+Includes 15 selected projects, updated academic information, virtual job simulations, credentials and the general one-page CV. Public portfolio: https://portfolio-website-lake-alpha.vercel.app/.
 
 ## Deployment
 
